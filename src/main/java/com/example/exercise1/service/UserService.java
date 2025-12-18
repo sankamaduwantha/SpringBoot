@@ -27,4 +27,9 @@ public class UserService {
         //map(source, destinationType) converts one object type to another.
         //Here, it converts User entities → UserDto objects.
     }
+    public UserDto saveuser(UserDto userDto){
+         userRepo.save(modelMapper.map(userDto, UserModel.class));
+         return userDto;
+    }
+
 }
