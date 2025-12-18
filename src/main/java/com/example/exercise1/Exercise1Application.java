@@ -17,6 +17,4 @@ public class Exercise1Application {
     public ModelMapper modelMapper(){
         return new ModelMapper();
     }
-
-
 }
