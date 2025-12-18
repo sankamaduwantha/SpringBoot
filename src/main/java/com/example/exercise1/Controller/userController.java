@@ -25,7 +25,9 @@ public class userController {
         return userService.saveuser(userDto);
     }
 
-
-
+    @PutMapping(value = "/updateuser")
+    public UserDto updateuser(@RequestBody UserDto userDto){
+        return userService.updateuser(userDto);
+    }
 
 }

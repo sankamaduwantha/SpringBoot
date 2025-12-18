@@ -32,4 +32,9 @@ public class UserService {
          return userDto;
     }
 
+    public UserDto updateuser(UserDto userDto){
+        userRepo.save(modelMapper.map(userDto, UserModel.class));
+        return userDto;
+    }
+
 }
