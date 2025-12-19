@@ -30,4 +30,10 @@ public class userController {
         return userService.updateuser(userDto);
     }
 
+    @DeleteMapping(value = "/deleteuser")
+    public String deleteuser(@RequestBody UserDto userDto){
+        return userService.deleteuser(userDto);
+    }
+
+
 }

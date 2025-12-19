@@ -37,4 +37,10 @@ public class UserService {
         return userDto;
     }
 
+    public String deleteuser(UserDto userDto){
+        userRepo.delete(modelMapper.map(userDto,UserModel.class));
+        return "Delete Successfully";
+    }
+
+
 }
