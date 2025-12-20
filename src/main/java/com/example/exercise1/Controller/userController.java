@@ -1,6 +1,7 @@
 package com.example.exercise1.Controller;
 
 import com.example.exercise1.dto.UserDto;
+import com.example.exercise1.model.UserModel;
 import com.example.exercise1.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
@@ -19,6 +20,12 @@ public class userController {
     public List<UserDto> getUser() {
         return userService.getAllUsers();
     }
+
+    @GetMapping(value ="/user/{userId}")
+    public UserDto getUserById(@PathVariable Integer userId){
+        return userService.getUserById(userId);
+    }
+
 
     @PostMapping(value = "/addUser")
     public UserDto saveuser(@RequestBody UserDto userDto){
